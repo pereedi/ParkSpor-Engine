@@ -1,0 +1,33 @@
+name: parkspot_mobile
+description: "ParkSpot Driver Mobile App — Live Aerial Parking, Multi-Level Availability, and Dual-Currency NGN & Espees Reservations."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_riverpod: ^2.6.1
+  go_router: ^14.6.2
+  dio: ^5.7.0
+  supabase_flutter: ^2.8.2
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  geolocator: ^13.0.2
+  qr_flutter: ^4.1.0
+  flutter_secure_storage: ^9.2.2
+  shared_preferences: ^2.3.4
+  url_launcher: ^6.3.1
+  app_links: ^6.3.3
+  intl: ^0.20.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

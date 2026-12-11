@@ -1,0 +1,27 @@
+{
+  "name": "parkspot-monorepo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ParkSpot monorepo (NestJS backend API, Supabase PostGIS migrations, and future web/mobile apps)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev --workspace=@parkspot/api",
+    "build:api": "npm run build --workspace=@parkspot/api",
+    "start:api": "npm run start:prod --workspace=@parkspot/api",
+    "dev:web": "npm run dev --workspace=@parkspot/web",
+    "build:web": "npm run build --workspace=@parkspot/web",
+    "lint:web": "npm run lint --workspace=@parkspot/web",
+    "test": "npm run test --workspace=@parkspot/api",
+    "test:e2e": "npm run test:e2e --workspace=@parkspot/api",
+    "lint": "npm run lint --workspace=@parkspot/api",
+    "db:start": "npx supabase start",
+    "db:stop": "npx supabase stop",
+    "db:reset": "npx supabase db reset"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

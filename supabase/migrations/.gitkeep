@@ -1,0 +1,2 @@
+# SQL migrations managed via Supabase CLI (`npx supabase migration new <name>`).
+# Stage 2 adds PostGIS extensions, core tables, GiST indexes, and RLS policies.
